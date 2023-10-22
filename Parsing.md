@@ -24,16 +24,16 @@ Returns line list of content that are trimmed.
 ### SubtitleTimeFormat
 ```
 
-        public class SubtitleTimeFormat
-        {
-            public int StartTimeOffset = 0;
+public class SubtitleTimeFormat
+{
+   public int StartTimeOffset = 0;
 
-            public int StartTimeLenght = 12;
+   public int StartTimeLenght = 12;
 
-            public int EndTimeOffset = 17;
+   public int EndTimeOffset = 17;
 
-            public int EndTimeLenght = 12;
+   public int EndTimeLenght = 12;
 
-            public string TimeStringFormat = @"hh\:mm\:ss\,fff";
-        }
+   public string TimeStringFormat = @"hh\:mm\:ss\,fff";
+}
 ```
