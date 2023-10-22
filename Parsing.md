@@ -17,7 +17,7 @@ S_trimmedLineIndexList
 Returns line list of content that are trimmed.
 
 ``
- public class SubtitleTimeFormat
+        public class SubtitleTimeFormat
         {
             public int StartTimeOffset = 0;
 
