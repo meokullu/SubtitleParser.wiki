@@ -15,11 +15,9 @@ Returns list of SubtitleBlocks (List<SubtitleBlock>)
 ### Trimmed result
 
 ```
-S_trimmedLineIndexList
+TrimmedLineIndexList
 ```
-
 Returns line list of content that are trimmed.
-
 
 ### SubtitleTimeFormat
 ```
