@@ -22,7 +22,7 @@ Returns line list of content that are trimmed.
 ### SubtitleTimeFormat
 ```
 
-public class SubtitleTimeFormat
+class SubtitleTimeFormat
 {
    public int StartTimeOffset = 0;
 
