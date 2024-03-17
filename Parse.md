@@ -18,20 +18,3 @@ Returns list of SubtitleBlocks (List<SubtitleBlock>)
 TrimmedLineIndexList
 ```
 Returns line list of content that are trimmed.
-
-### SubtitleTimeFormat
-```
-
-class SubtitleTimeFormat
-{
-   public int StartTimeOffset = 0;
-
-   public int StartTimeLenght = 12;
-
-   public int EndTimeOffset = 17;
-
-   public int EndTimeLenght = 12;
-
-   public string TimeStringFormat = @"hh\:mm\:ss\,fff";
-}
-```
