@@ -15,5 +15,4 @@ Welcome to the SubtitleParser wiki!
 * [See](https://github.com/meokullu/SubtitleParser/wiki/5.-SubtitleTimeFormat)
 
 #### Parse
-* For parsing; methods, ~~example of output~~
-[See](https://github.com/meokullu/SubtitleParser/wiki/6.-Parse)
+* [See](https://github.com/meokullu/SubtitleParser/wiki/6.-Parse)
